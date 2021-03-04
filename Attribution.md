@@ -6,7 +6,7 @@ Teams don't use mob at all or only for some commands because co-authors aren't p
 
 ## mob done --squash
 
-Usually, mob next creates WIP commits and `mob done --squash` creates a single commit of all changes at the end. 
+Usually, mob next creates WIP commits and `mob done --squash` puts all changes in the staging area and the user creates a single commit of all changes at the end. 
 
 Approaches:
 - Gather all git authors who made a WIP commit and help the user to include those users in some form in the new commit the user will create manually. What about authors that haven't made an actual commit but are still part of the mob?
